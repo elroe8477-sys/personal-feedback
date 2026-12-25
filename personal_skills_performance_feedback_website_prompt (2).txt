@@ -1,0 +1,177 @@
+PROJECT: PERSONAL SKILLS & PERFORMANCE FEEDBACK WEBSITE
+
+Build a complete, modern, responsive personal feedback website where I
+can collect honest and constructive feedback about my skills, abilities,
+and performance. The purpose is to understand my strengths, identify
+areas for improvement, and support my personal development.
+
+IMPORTANT: - This is a separate, standalone personal website. Do not
+connect it to the Gaber NGO website. - Use a clean, professional design
+with a WHITE AND GREEN color palette. - Preferred colors: white
+(#FFFFFF), emerald green (#15945B), deep green (#123D2B), and very light
+green (#EAF5EE). - Keep the design elegant, accessible, easy to use, and
+suitable for a personal professional profile. - Build actual working
+features, not just visual mockups.
+
+1.  PUBLIC HOMEPAGE
+
+Create a welcoming homepage with: - A clear brand/title such as “Grow.”
+or “Personal Growth”. - A hero heading: “Your Honest Feedback Helps Me
+Grow.” - A short explanation that feedback helps me understand how
+others experience my skills and performance. - A prominent “Give
+Feedback” button linking to the feedback form. - Navigation links for
+Home, Skills, Give Feedback, and About. - An About section explaining
+the purpose of the platform. - A footer with a short growth message.
+
+2.  SKILLS TO EVALUATE
+
+Allow visitors to evaluate these skills: - Communication - Leadership -
+Teamwork and collaboration - Creativity and innovation -
+Problem-solving - Time management - Critical thinking - Technical and
+digital skills - Presentation and public speaking - Responsibility and
+discipline
+
+Provide a clear rating scale from 1 to 5 for each skill. Explain the
+scale so visitors understand what each rating means. Make ratings easy
+to select on phones, tablets, and computers.
+
+3.  FEEDBACK FORM
+
+Create a clear and user-friendly feedback form with: - Name (optional) -
+Email address (optional) - Relationship with me (Friend, Classmate,
+Teacher, Colleague, Other) - Feedback category or skill being
+evaluated - Individual skill ratings from 1 to 5 - Overall performance
+rating from 1 to 5 - My greatest strengths - Areas where I could
+improve - Specific suggestions for improvement - Additional comments
+
+Include an option to submit feedback anonymously. When anonymous
+submission is selected, do not collect or display the visitor’s name or
+email. Clearly explain which fields are optional and which are required.
+
+Validate the form and show a clear confirmation after successful
+submission. Prevent empty or invalid submissions and provide helpful
+error messages.
+
+4.  FEEDBACK STORAGE AND PRIVACY
+
+Store submissions in a real backend database so feedback submitted from
+different devices is available to the administrator.
+
+Do not rely on browser localStorage as the permanent database for a live
+multi-user website. LocalStorage may be used only for a temporary
+prototype.
+
+Protect personal information: - Use secure server-side validation. - Do
+not expose feedback records or private contact information publicly. -
+Do not put admin passwords or secret keys in frontend JavaScript. - Use
+secure authentication and authorization. - Provide reasonable spam
+protection. - Collect only the information needed for feedback. - Do not
+publish individual feedback without permission.
+
+5.  PRIVATE ADMIN DASHBOARD
+
+Create a separate admin area, for example at /admin. It must not appear
+in the public navigation menu or homepage.
+
+Requirements: - Create a secure admin login using the backend
+authentication system. - Only authorized administrators can access the
+dashboard and its data. - Protect admin pages and backend/API
+operations. Hiding a link is not sufficient security. - Never hardcode a
+real password in HTML or JavaScript.
+
+The dashboard should allow the administrator to: - View all submitted
+feedback. - Open and read individual submissions. - See the date and
+time of each submission. - View ratings for each skill and overall
+performance. - Filter feedback by skill, category, relationship, rating,
+and date. - Search submissions. - View anonymous submissions without
+trying to identify the sender. - Mark submissions as new, reviewed, or
+archived. - Delete inappropriate or unwanted submissions. - Export
+feedback reports, for example as CSV. - View summary statistics and
+charts.
+
+6.  ANALYTICS AND PERSONAL DEVELOPMENT
+
+Create an analytics area in the admin dashboard showing: - Total
+feedback submissions. - Average overall performance rating. - Average
+rating for each skill. - Highest-rated skills. - Skills with lower
+ratings that may need attention. - Feedback trends over time. - Common
+strengths mentioned. - Common improvement suggestions.
+
+Use readable charts and summary cards. Present the information neutrally
+and constructively. Do not treat ratings as an absolute measure of a
+person’s worth or ability.
+
+7.  DESIGN AND USER EXPERIENCE
+
+Use a consistent white and green theme: - White: #FFFFFF - Emerald
+green: #15945B - Deep green: #123D2B - Light green: #EAF5EE - Soft
+neutral background: #F7FAF8
+
+Design direction: - Modern, minimal, clean, and professional. - Clear
+typography and comfortable spacing. - Attractive cards with subtle
+shadows and rounded corners. - Consistent buttons, forms, navigation,
+and section headings. - Subtle hover effects and animations that do not
+distract. - Good color contrast and accessible form labels. - Make the
+site feel like a personal development platform, not an ordinary contact
+form.
+
+8.  RESPONSIVE DESIGN AND BROWSER SUPPORT
+
+Make the entire website responsive on: - Desktop computers - Laptops -
+Tablets - Android phones - iPhones
+
+Support current versions of: - Google Chrome - Mozilla Firefox -
+Microsoft Edge - Safari - Common mobile browsers
+
+Use responsive layouts and media queries. Ensure navigation, cards,
+charts, forms, buttons, and tables adapt to small screens. Avoid
+horizontal scrolling, overlapping elements, and text that is too small.
+
+9.  TECHNICAL REQUIREMENTS
+
+Use: - HTML for page structure. - CSS for styling and responsive
+layouts. - JavaScript for frontend interactions and validation. -
+Bootstrap if it helps create a consistent responsive layout. - A
+suitable backend and database for permanent, multi-user feedback
+storage.
+
+Before choosing or adding a backend, inspect the existing project and
+explain what is already available. If no backend exists, recommend a
+suitable beginner-friendly option and implement the required server-side
+functionality.
+
+Organize the project into separate, clearly named files and folders.
+Keep frontend, backend, and database configuration organized. Include
+clear setup instructions.
+
+Do not: - Replace existing working project files without checking them
+first. - Create buttons or controls that do nothing. - pretend
+localStorage is a shared online database. - expose private feedback or
+admin data on public pages. - claim that authentication is secure if it
+is only a frontend mockup.
+
+10. TESTING AND DELIVERY
+
+Before finishing: - Test navigation and all buttons. - Test form
+validation and submission. - Test anonymous submissions. - Confirm
+feedback is stored in the database. - Confirm feedback appears in the
+authorized admin dashboard. - Confirm unauthorized visitors cannot
+access admin data or operations. - Test responsive layouts on different
+screen sizes. - Check for browser console errors. - Explain how to run
+the website locally in VS Code. - Explain how to configure the database
+and admin account. - Explain how to deploy the website so visitors can
+submit feedback online.
+
+FINAL GOAL
+
+Create a fully functional personal skills and performance feedback
+platform. Visitors should be able to share honest, respectful,
+constructive feedback. I should be able to securely review submissions,
+understand patterns in the feedback, recognize strengths, identify areas
+for improvement, and use the results as one tool for continuous personal
+development.
+
+First inspect the existing project files. Then implement the website in
+a clear sequence, preserving any useful existing work. If a feature
+requires backend or database configuration, implement it properly and
+explain any setup steps I must complete.

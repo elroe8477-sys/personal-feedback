@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Feedback | Growth Starts Here</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">Grow<span>.</span></a>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#skills">Skills</a>
+                <a href="#feedback">Give Feedback</a>
+                <a href="#about">About</a>
+            </div>
+
+            <a href="#feedback" class="nav-btn">Share Your Thoughts</a>
+            <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="small-heading">PERSONAL GROWTH JOURNEY</p>
+            <h1>Your Honest Feedback Helps Me <span>Grow.</span></h1>
+            <p class="hero-description">
+                I believe that growth begins with listening.
+                Share your honest opinions about my skills,
+                performance, and areas where I can improve.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#feedback" class="primary-btn">Give Feedback →</a>
+                <a href="#skills" class="secondary-btn">Explore My Skills</a>
+            </div>
+        </div>
+
+        <div class="hero-card">
+            <div class="quote-mark">“</div>
+            <h2>Growth is a continuous journey.</h2>
+            <p>Your perspective can make a difference in my development.</p>
+            <div class="quote-line"></div>
+            <span>THANK YOU FOR BEING PART OF MY JOURNEY</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <p class="small-heading">ABOUT THIS PLATFORM</p>
+        <h2>A Space for Honest <span>Opinions</span></h2>
+        <p class="section-description">
+            This platform is created to collect constructive feedback
+            about my personal skills and performance. Your opinions
+            help me recognize my strengths and discover opportunities
+            for improvement.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills section" id="skills">
+        <p class="small-heading">WHAT I WANT TO IMPROVE</p>
+        <h2>Skills Evaluation</h2>
+        <p class="section-description">
+            Share your opinion about the following skills.
+        </p>
+
+        <div class="skills-grid" id="skillsGrid">
+            <!-- Skills generated with JavaScript -->
+        </div>
+    </section>
+
+    <!-- Feedback Form -->
+    <section class="feedback-section section" id="feedback">
+        <div class="feedback-heading">
+            <p class="small-heading">YOUR VOICE MATTERS</p>
+            <h2>Share Your <span>Feedback</span></h2>
+            <p>Your honest opinion is valuable. Feel free to share it.</p>
+        </div>
+
+        <form id="feedbackForm">
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="name">Your Name (Optional)</label>
+                    <input type="text" id="name" placeholder="Enter your name">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email (Optional)</label>
+                    <input type="email" id="email" placeholder="Enter your email">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="relationship">Your Relationship With Me</label>
+                    <select id="relationship" required>
+                        <option value="">Select relationship</option>
+                        <option>Friend</option>
+                        <option>Classmate</option>
+                        <option>Teacher</option>
+                        <option>Colleague</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="category">Feedback Category</label>
+                    <select id="category" required>
+                        <option value="">Select category</option>
+                        <option>Communication</option>
+                        <option>Leadership</option>
+                        <option>Teamwork</option>
+                        <option>Creativity</option>
+                        <option>Problem Solving</option>
+                        <option>Time Management</option>
+                        <option>Technical Skills</option>
+                        <option>Overall Performance</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Overall Performance Rating</label>
+                <div class="rating" id="overallRating">
+                    <button type="button" data-rating="1" aria-label="1 star">★</button>
+                    <button type="button" data-rating="2" aria-label="2 stars">★</button>
+                    <button type="button" data-rating="3" aria-label="3 stars">★</button>
+                    <button type="button" data-rating="4" aria-label="4 stars">★</button>
+                    <button type="button" data-rating="5" aria-label="5 stars">★</button>
+                </div>
+                <small id="ratingText">Select a rating</small>
+            </div>
+
+            <div class="form-group">
+                <label for="strengths">What Are My Greatest Strengths?</label>
+                <textarea id="strengths" rows="3"
+                    placeholder="Tell me what you think I do well..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="improvements">What Should I Improve?</label>
+                <textarea id="improvements" rows="3"
+                    placeholder="Tell me where I can improve..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="suggestions">Your Suggestions</label>
+                <textarea id="suggestions" rows="3"
+                    placeholder="What advice would you give me?"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="comments">Additional Comments</label>
+                <textarea id="comments" rows="3"
+                    placeholder="Anything else you would like to share..."></textarea>
+            </div>
+
+            <label class="anonymous-option">
+                <input type="checkbox" id="anonymous">
+                Submit my feedback anonymously
+            </label>
+
+            <button type="submit" class="primary-btn submit-btn">
+                Submit Feedback →
+            </button>
+
+            <p id="successMessage" class="success-message"></p>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <a href="#" class="logo">Grow<span>.</span></a>
+        <p>Every opinion is an opportunity to grow.</p>
+        <p class="copyright">© 2026 Personal Feedback Platform. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
